@@ -1,0 +1,10 @@
+﻿{
+    "version":  "0.9.90",
+    "mandatory":  true,
+    "assets":  {
+                   "win-x64":  {
+                                   "url":  "https://github.com/v1tcey/v1gravity/releases/download/v0.9.90/v1g.exe",
+                                   "sha256":  "f0454b021069e515e286f17e3840e60451480784d0f453ffb75eaaa4e45bb781"
+                               }
+               }
+}
