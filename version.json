@@ -4,7 +4,7 @@
     "assets":  {
                    "win-x64":  {
                                    "url":  "https://github.com/v1tcey/v1gravity/releases/download/v0.9.93/v1g.exe",
-                                   "sha256":  "fc2f453684ef9d74657bc0ca423263955896411c69f28e134b069925e434fd9a"
+                                   "sha256":  "dc9732f2c231fa6c24a1b557629f88278b69c74de2f04584e52bb308b721c087"
                                }
                }
 }
