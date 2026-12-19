@@ -23,6 +23,9 @@ $rid = Get-V1gRid
 Write-Host "Installing V1Gravity CLI ($rid)..." -ForegroundColor Cyan
 
 $manifest = Invoke-RestMethod -Uri $ManifestUrl -UseBasicParsing
+if ($manifest -is [string]) {
+    $manifest = $manifest | ConvertFrom-Json
+}
 $version = $manifest.version
 $asset = $manifest.assets.$rid
 
