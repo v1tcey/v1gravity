@@ -9,7 +9,11 @@ $ManifestUrl = "https://raw.githubusercontent.com/$Repo/main/version.json?t=$([D
 
 function Get-V1gRid {
     if ($env:OS -eq 'Windows_NT') {
-        $arch = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString().ToLowerInvariant()
+        $arch = switch ($env:PROCESSOR_ARCHITECTURE) {
+            'AMD64' { 'x64' }
+            'ARM64' { 'arm64' }
+            default { if ([Environment]::Is64BitOperatingSystem) { 'x64' } else { 'x86' } }
+        }
         return "win-$arch"
     }
     throw 'This installer currently supports Windows only.'
